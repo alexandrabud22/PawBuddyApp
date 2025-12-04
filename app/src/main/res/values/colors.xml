@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Basic colors -->
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="light_gray">#F2F2F2</color>
+
+    <!-- Text colors -->
+    <color name="text_dark">#222222</color>
+    <color name="text_light">#777777</color>
+
+    <!-- App theme colors -->
+    <color name="orange_start">#FF7A00</color>
+    <color name="orange_end">#FFC300</color>
+
+    <color name="nav_active">#FF7A00</color>   <!-- orange -->
+    <color name="nav_inactive">#999999</color> <!-- gray -->
+    <color name="nav_background">#FFFFFFFF</color>
+
+    <!-- Background for bottom navigation -->
+    <color name="light_purple">#F3E9FF</color>
+
+    <!-- Icon + Text color for bottom nav -->
+    <color name="nav_item_color">#444444</color> <!-- neutral dark grey -->
+
+
+    <!-- Optional: darker active color -->
+    <color name="nav_item_color_active">#4A2FA3</color>
+
+
+</resources>

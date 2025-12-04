@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@drawable/rounded_white"
+    android:elevation="3dp"
+    android:layout_marginBottom="12dp">
+
+    <TextView
+        android:id="@+id/txtWalkDate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="12 Feb 2025"
+        android:textStyle="bold"
+        android:textColor="@color/text_dark"
+        android:textSize="16sp"/>
+
+    <TextView
+        android:id="@+id/txtWalkDuration"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Duration: 32 min"
+        android:textColor="@color/text_light"
+        android:layout_marginTop="4dp"/>
+
+    <TextView
+        android:id="@+id/txtWalkDistance"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Distance: 2.4 km"
+        android:textColor="@color/text_light"
+        android:layout_marginTop="2dp"/>
+
+</LinearLayout>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App -->
+    <string name="app_name">PawBuddyApp</string>
+
+    <!-- Bottom nav titles -->
+    <string name="nav_home">Home</string>
+    <string name="nav_health">Health</string>
+    <string name="nav_training">Training</string>
+    <string name="nav_walks">Walks</string>
+    <string name="nav_events">Events</string>
+
+    <!-- Dog profile header + labels -->
+    <string name="dog_name">Dog Name</string>
+
+    <string name="name_label">Name</string>
+    <string name="breed_label">Breed</string>
+    <string name="gender_label">Gender</string>
+    <string name="color_label">Color</string>
+    <string name="birthdate_label">Birthdate</string>
+    <string name="age_label">Age</string>
+    <string name="microchip_label">Microchip Number</string>
+    <string name="weight_label">Weight (kg)</string>
+
+    <!-- Accessibility / buttons -->
+    <string name="edit_profile">Edit profile</string>
+    <string name="dog_photo">Dog photo</string>
+</resources>

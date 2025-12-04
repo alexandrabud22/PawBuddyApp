@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5">
+
+    <!-- ================= HEADER (orange gradient + avatar + edit) ================= -->
+    <LinearLayout
+        android:id="@+id/header"
+        android:layout_width="match_parent"
+        android:layout_height="240dp"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:background="@drawable/bg_header_gradient">
+
+        <!-- Edit profile icon -->
+        <ImageView
+            android:id="@+id/btnEditDog"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:layout_gravity="end"
+            android:layout_margin="16dp"
+            android:padding="8dp"
+            android:src="@drawable/ic_edit"
+            app:tint="@android:color/white"
+            android:contentDescription="@string/edit_profile" />
+
+        <!-- Dog photo -->
+        <ImageView
+            android:id="@+id/dogImage"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:src="@drawable/ic_dog_placeholder"
+            android:background="@drawable/circle_white"
+            android:padding="4dp"
+            android:layout_gravity="center"
+            android:contentDescription="@string/dog_photo" />
+    </LinearLayout>
+
+    <!-- ================ SCROLLABLE CONTENT (white card) ================== -->
+    <!-- marginTop to sit under the header, marginBottom to stay above navbar -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="200dp"
+        android:layout_marginBottom="78dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <LinearLayout
+                android:id="@+id/cardContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/bg_card_white"
+                android:padding="20dp">
+
+                <!-- Header: name + breed -->
+                <TextView
+                    android:id="@+id/dogNameTextView"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/dog_name"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="@android:color/black" />
+
+                <TextView
+                    android:id="@+id/dogBreedTextView"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/breed_label"
+                    android:textSize="14sp"
+                    android:textColor="#777777"
+                    android:layout_marginBottom="16dp" />
+
+                <!-- Grid: label / value pairs -->
+                <GridLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:rowCount="7"
+                    android:columnCount="2"
+                    android:alignmentMode="alignMargins"
+                    android:columnOrderPreserved="false">
+
+                    <!-- Name -->
+                    <TextView
+                        style="@style/ProfileLabel"
+                        android:text="@string/name_label" />
+                    <TextView
+                        android:id="@+id/dogNameValue"
+                        style="@style/ProfileValue" />
+
+                    <!-- Breed -->
+                    <TextView
+                        style="@style/ProfileLabel"
+                        android:text="@string/breed_label" />
+                    <TextView
+                        android:id="@+id/dogBreedValue"
+                        style="@style/ProfileValue" />
+
+                    <!-- Gender -->
+                    <TextView
+                        style="@style/ProfileLabel"
+                        android:text="@string/gender_label" />
+                    <TextView
+                        android:id="@+id/dogGenderValue"
+                        style="@style/ProfileValue" />
+
+                    <!-- Color -->
+                    <TextView
+                        style="@style/ProfileLabel"
+                        android:text="@string/color_label" />
+                    <TextView
+                        android:id="@+id/dogColorValue"
+                        style="@style/ProfileValue" />
+
+                    <!-- Birthdate -->
+                    <TextView
+                        style="@style/ProfileLabel"
+                        android:text="@string/birthdate_label" />
+                    <TextView
+                        android:id="@+id/dogBirthdayValue"
+                        style="@style/ProfileValue" />
+
+                    <!-- Age -->
+                    <TextView
+                        style="@style/ProfileLabel"
+                        android:text="@string/age_label" />
+                    <TextView
+                        android:id="@+id/dogAgeValue"
+                        style="@style/ProfileValue" />
+
+                    <!-- Microchip -->
+                    <TextView
+                        style="@style/ProfileLabel"
+                        android:text="@string/microchip_label" />
+                    <TextView
+                        android:id="@+id/dogMicrochipValue"
+                        style="@style/ProfileValue" />
+
+                    <!-- Weight -->
+                    <TextView
+                        style="@style/ProfileLabel"
+                        android:text="@string/weight_label" />
+                    <TextView
+                        android:id="@+id/dogWeightValue"
+                        style="@style/ProfileValue" />
+
+                </GridLayout>
+
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- =================== BOTTOM NAVIGATION ======================= -->
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomNavigation"
+        android:layout_width="match_parent"
+        android:layout_height="78dp"
+        android:layout_gravity="bottom"
+        android:background="@color/light_purple"
+        app:itemIconTint="@color/nav_item_color"
+        app:itemTextColor="@color/nav_item_color"
+        app:labelVisibilityMode="labeled"
+        app:menu="@menu/bottom_nav_menu" />
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/light_gray"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- HEADER -->
+        <TextView
+            android:id="@+id/dailyCareTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Daily Care"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_dark"
+            android:layout_marginBottom="6dp" />
+
+        <TextView
+            android:id="@+id/dailyCareSubtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Your dog's daily routines and tasks"
+            android:textSize="14sp"
+            android:textColor="@color/text_light"
+            android:layout_marginBottom="20dp" />
+
+        <!-- FEEDING SECTION -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/rounded_white"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:elevation="4dp"
+            android:layout_marginBottom="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Feeding"
+                android:textStyle="bold"
+                android:textColor="@color/text_dark"
+                android:textSize="18sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Morning, afternoon and evening meals"
+                android:textColor="@color/text_light"
+                android:layout_marginTop="4dp"
+                android:textSize="14sp" />
+
+            <Button
+                android:id="@+id/btnFeeding"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Manage Feeding"
+                android:backgroundTint="@color/orange_start"
+                android:textColor="@color/white"
+                android:layout_marginTop="12dp" />
+        </LinearLayout>
+
+        <!-- GROOMING SECTION -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/rounded_white"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:elevation="4dp"
+            android:layout_marginBottom="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Grooming"
+                android:textStyle="bold"
+                android:textColor="@color/text_dark"
+                android:textSize="18sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Bathing, brushing and nail care"
+                android:textColor="@color/text_light"
+                android:layout_marginTop="4dp"
+                android:textSize="14sp" />
+
+            <Button
+                android:id="@+id/btnGrooming"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Manage Grooming"
+                android:backgroundTint="@color/orange_start"
+                android:textColor="@color/white"
+                android:layout_marginTop="12dp" />
+        </LinearLayout>
+
+        <!-- MEDICATION SECTION -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/rounded_white"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:elevation="4dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Medication"
+                android:textStyle="bold"
+                android:textColor="@color/text_dark"
+                android:textSize="18sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Track pills, supplements and treatments"
+                android:textColor="@color/text_light"
+                android:layout_marginTop="4dp"
+                android:textSize="14sp" />
+
+            <Button
+                android:id="@+id/btnMedication"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Manage Medication"
+                android:backgroundTint="@color/orange_start"
+                android:textColor="@color/white"
+                android:layout_marginTop="12dp" />
+        </LinearLayout>
+
+
+    </LinearLayout>
+</ScrollView>

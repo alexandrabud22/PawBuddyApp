@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@color/light_gray">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- HEADER -->
+        <TextView
+            android:id="@+id/feedingTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Feeding Schedule"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_dark"
+            android:layout_marginBottom="6dp" />
+
+        <TextView
+            android:id="@+id/feedingSubtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Track daily meals for your dog"
+            android:textSize="14sp"
+            android:textColor="@color/text_light"
+            android:layout_marginBottom="20dp" />
+
+
+        <!-- BREAKFAST CARD -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/rounded_white"
+            android:padding="16dp"
+            android:elevation="4dp"
+            android:layout_marginBottom="18dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Breakfast"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:textColor="@color/text_dark" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Time: 8:00 AM"
+                android:textColor="@color/text_light"
+                android:layout_marginTop="4dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Meal: Dry food (150g)"
+                android:textColor="@color/text_dark"
+                android:layout_marginTop="6dp"/>
+
+            <Button
+                android:id="@+id/btnEditBreakfast"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Edit Breakfast"
+                android:backgroundTint="@color/orange_start"
+                android:textColor="@color/white"
+                android:layout_marginTop="10dp" />
+        </LinearLayout>
+
+
+        <!-- LUNCH CARD -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/rounded_white"
+            android:padding="16dp"
+            android:elevation="4dp"
+            android:layout_marginBottom="18dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Lunch"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:textColor="@color/text_dark" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Time: 1:00 PM"
+                android:textColor="@color/text_light"
+                android:layout_marginTop="4dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Meal: Chicken (120g)"
+                android:textColor="@color/text_dark"
+                android:layout_marginTop="6dp"/>
+
+            <Button
+                android:id="@+id/btnEditLunch"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Edit Lunch"
+                android:backgroundTint="@color/orange_start"
+                android:textColor="@color/white"
+                android:layout_marginTop="10dp" />
+        </LinearLayout>
+
+
+        <!-- DINNER CARD -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/rounded_white"
+            android:padding="16dp"
+            android:elevation="4dp"
+            android:layout_marginBottom="18dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Dinner"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:textColor="@color/text_dark" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Time: 7:00 PM"
+                android:textColor="@color/text_light"
+                android:layout_marginTop="4dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Meal: Wet food (180g)"
+                android:textColor="@color/text_dark"
+                android:layout_marginTop="6dp"/>
+
+            <Button
+                android:id="@+id/btnEditDinner"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Edit Dinner"
+                android:backgroundTint="@color/orange_start"
+                android:textColor="@color/white"
+                android:layout_marginTop="10dp" />
+        </LinearLayout>
+
+
+        <!-- ADD NEW FEEDING ENTRY -->
+        <Button
+            android:id="@+id/btnAddFeeding"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Add Feeding Entry"
+            android:backgroundTint="@color/orange_start"
+            android:textColor="@color/white"
+            android:layout_marginBottom="40dp"/>
+    </LinearLayout>
+
+</ScrollView>

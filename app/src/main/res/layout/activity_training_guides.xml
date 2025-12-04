@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/trainingTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Training Guides"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Basic Commands Section -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Basic Commands"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/cmdSit"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Sit: Hold treat above head and move backwards."
+            android:textSize="16sp"
+            android:layout_marginBottom="4dp" />
+
+        <TextView
+            android:id="@+id/cmdStay"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Stay: Use open palm and reward stillness."
+            android:textSize="16sp"
+            android:layout_marginBottom="4dp" />
+
+        <TextView
+            android:id="@+id/cmdCome"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Come: Use excited voice and reward quick response."
+            android:textSize="16sp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Advanced Commands -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Advanced Commands"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/cmdFetch"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Fetch: Use a toy and reward return."
+            android:textSize="16sp"
+            android:layout_marginBottom="4dp" />
+
+        <TextView
+            android:id="@+id/cmdHeel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Heel: Keep dog beside your leg while walking."
+            android:textSize="16sp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Back Button -->
+        <Button
+            android:id="@+id/btnBackToProfile"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Back to Profile" />
+
+    </LinearLayout>
+
+</ScrollView>
